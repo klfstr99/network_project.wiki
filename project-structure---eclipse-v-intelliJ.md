@@ -2,4 +2,6 @@ I narrowed down the issue I am having with our project. Since the project was cr
 
 From what I have read, projects from intelliJ need to be converted to Eclipse before importing: https://stackoverflow.com/questions/5781137/how-to-convert-intellij-project-to-eclipse
 
+I have found some information about importing in intelliJ project into Eclipse. 
+
 
