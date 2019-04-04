@@ -1,0 +1,2 @@
+I am having a challenge understanding the most recent client/server code that Anton worked on. Since we didn't have time to go through this in class today and meeting for us is a challenge due to our schedules, I wonder if we might try creating videos to share with the team on our wiki? 
+This is an open source video capture tool that I have found helpful: https://obsproject.com/
